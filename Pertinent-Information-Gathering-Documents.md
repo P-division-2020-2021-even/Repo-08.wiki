@@ -33,9 +33,9 @@
 
 **5. The Cost Estimated is about Rs 4000**
 
-**6. **Silk Winding Machine **
+****6. **Silk Winding Machine ****
 
-     **This is the link which we can refer the information about it:-**  [Info about Silk Winding Machine can be refered] (https://www.irjet.net/archives/V4/i3/IRJET-V4I3378.pdf)
+**     **This is the link which we can refer the information about it:-** ** [Info about Silk Winding Machine can be referred] (https://www.irjet.net/archives/V4/i3/IRJET-V4I3378.pdf)
   
        Winding of silk is the most primary and important phase of this process. This job of winding silk is very tiresome and time consuming process.
        The winding of silk thread is very tiresome job. The process is highly time-consuming and less precise. The process totally depends on skill of 
@@ -44,7 +44,7 @@
         system. These machines are particularly fully automated and of high cost, which are not purchasable to the handloom worker. The need of handloom 
         worker for household use or small industries is that to have a low cost silk winding machine.
        
-       **This is the image of Automatic Silk Winding Machine:-**  [Image of Automatic Silk Winding Machine](https://5.imimg.com/data5/WE/WJ/QX/ANDROID-13609495/product-jpeg-500x500.png)
+       ****This is the image of Automatic Silk Winding Machine:-** ** [Image of Automatic Silk Winding Machine](https://5.imimg.com/data5/WE/WJ/QX/ANDROID-13609495/product-jpeg-500x500.png)
       
        ** Objectives of the project:-**
            1. To reduce winding process time
