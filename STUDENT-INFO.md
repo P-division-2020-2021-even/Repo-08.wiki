@@ -6,11 +6,11 @@
 
   **Roll number** : 1639
 
-* **Name** : 
+* **Name** : Rashmi Koppad
 
-  **USN** : 
+  **USN** : 01FE20BEC256
 
-  **Roll number** : 
+  **Roll number** : 1633
 
 * **Name** :
 
