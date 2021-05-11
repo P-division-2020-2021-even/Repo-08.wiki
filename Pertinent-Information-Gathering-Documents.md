@@ -33,7 +33,7 @@
 
 **5. The Cost Estimated is about Rs 4000**
 
-** 6. Silk Winding Machine**
+**6. Silk Winding Machine:-**
 
 **This is the link which we can refer the information about it:-**  [Info about Silk Winding Machine can be referred] (https://www.irjet.net/archives/V4/i3/IRJET-V4I3378.pdf)
   
