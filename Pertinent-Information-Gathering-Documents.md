@@ -33,9 +33,9 @@
 
 **5. The Cost Estimated is about Rs 4000**
 
-****  6. Silk Winding Machine****
+** 6. Silk Winding Machine**
 
-**     **This is the link which we can refer the information about it:-** ** [Info about Silk Winding Machine can be referred] (https://www.irjet.net/archives/V4/i3/IRJET-V4I3378.pdf)
+**This is the link which we can refer the information about it:-**  [Info about Silk Winding Machine can be referred] (https://www.irjet.net/archives/V4/i3/IRJET-V4I3378.pdf)
   
        Winding of silk is the most primary and important phase of this process. This job of winding silk is very tiresome and time consuming process.
        The winding of silk thread is very tiresome job. The process is highly time-consuming and less precise. The process totally depends on skill of 
@@ -44,20 +44,20 @@
         system. These machines are particularly fully automated and of high cost, which are not purchasable to the handloom worker. The need of handloom 
         worker for household use or small industries is that to have a low cost silk winding machine.
        
-****This is the image of Automatic Silk Winding Machine:-**** [Image of Automatic Silk Winding Machine] 
+**This is the image of Automatic Silk Winding Machine:-** [Image of Automatic Silk Winding Machine] 
  (https://5.imimg.com/data5/WE/WJ/QX/ANDROID-13609495/product-jpeg-500x500.png)
       
-       ** Objectives of the project:-**
+**Objectives of the project:-**
            1. To reduce winding process time
            2. To increase the precision of winding process.
            3. To reduce overall cost of process.
 
-       **Three zones of winding:-**
+**Three zones of winding:-**
            1. Unwinding zone-In this zone silk gets unwounded from hank.
            2. Tension zone-In this zone proper thread tension  is maintained for respective type of silk thread.
            3. Winding zone-in this zone silk gets wounded on bobbin.
     
-       **Design Methodology:-**
+**Design Methodology:-**
            Design consists of application of scientific principles, technical information and imagination for development of new or improvised machine or 
            mechanism to perform a specific function with maximum economy & efficiency.
      Hence a careful design approach has to be adopted. The total design work has been split up into two parts;
@@ -68,7 +68,7 @@
        measures to be provided, servicing aids, ease of maintenance, scope of improvement, weight of machine from ground level, total weight of machine 
         and a lot more.
 
-       **BENEFITS OF PROJECT:-**
+**BENEFITS OF PROJECT:-**
               Easy To Operate:
                    Machine is very simple in the operation unlike other machines; this machine does not include any complicated electronic devices or 
                    controls. This makes the machine quite easy to operate.
