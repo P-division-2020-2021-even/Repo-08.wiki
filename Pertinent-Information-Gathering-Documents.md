@@ -33,32 +33,44 @@
 
 **5. The Cost Estimated is about Rs 4000**
 
-**6. Silk Winding Machine:-**
+**6. Exiting or Direct solution for the need statement**
 
-**This is the link which we can refer the information about it:-**  [Info about Silk Winding Machine can be referred] (https://www.irjet.net/archives/V4/i3/IRJET-V4I3378.pdf)
+### Silk Winding Machine
+
+**This is the link which we can refer the information about it:-** (https://www.irjet.net/archives/V4/i3/IRJET-V4I3378.pdf)
+
   
-       Winding of silk is the most primary and important phase of this process. This job of winding silk is very tiresome and time consuming process.
-       The winding of silk thread is very tiresome job. The process is highly time-consuming and less precise. The process totally depends on skill of 
-        the labor. Also the time required for the winding varies largely from worker to worker thus making process time unpredictable. There are various 
-        types of silk winding machine available in the different textile industries, there machine based on the random, precision, step precision winding 
-        system. These machines are particularly fully automated and of high cost, which are not purchasable to the handloom worker. The need of handloom 
-        worker for household use or small industries is that to have a low cost silk winding machine.
+ Winding of silk is the most primary and important phase of this process. This job of winding silk is very tiresome and time consuming process.
+ The winding of silk thread is very tiresome job. The process is highly time-consuming and less precise. The process totally depends on skill of 
+ the labor. Also the time required for the winding varies largely from worker to worker thus making process time unpredictable. There are various 
+ types of silk winding machine available in the different textile industries, there machine based on the random, precision, step precision winding 
+ system. These machines are particularly fully automated and of high cost, which are not purchasable to the handloom worker. The need of handloom 
+ worker for household use or small industries is that to have a low cost silk winding machine.
        
-**This is the image of Automatic Silk Winding Machine:-** [Image of Automatic Silk Winding Machine] 
- (https://5.imimg.com/data5/WE/WJ/QX/ANDROID-13609495/product-jpeg-500x500.png)
+**This is the image of Automatic Silk Winding Machine:-** 
+
+ ![Silk winding machine](https://5.imimg.com/data5/WE/WJ/QX/ANDROID-13609495/product-jpeg-500x500.png)
       
 **Objectives of the project:-**
-           1. To reduce winding process time
-           2. To increase the precision of winding process.
-           3. To reduce overall cost of process.
+
+   1. To reduce winding process time.
+
+   2. To increase the precision of winding process.
+
+   3. To reduce overall cost of process.
+
 
 **Three zones of winding:-**
-           1. Unwinding zone-In this zone silk gets unwounded from hank.
-           2. Tension zone-In this zone proper thread tension  is maintained for respective type of silk thread.
-           3. Winding zone-in this zone silk gets wounded on bobbin.
+
+   1. Unwinding zone-In this zone silk gets unwounded from hank.
+
+   2. Tension zone-In this zone proper thread tension  is maintained for respective type of silk thread.
+
+   3. Winding zone-in this zone silk gets wounded on bobbin.
+
     
 **Design Methodology:-**
-           Design consists of application of scientific principles, technical information and imagination for development of new or improvised machine or 
+   Design consists of application of scientific principles, technical information and imagination for development of new or improvised machine or 
            mechanism to perform a specific function with maximum economy & efficiency.
      Hence a careful design approach has to be adopted. The total design work has been split up into two parts;
       1. System design.
@@ -69,26 +81,24 @@
         and a lot more.
 
 **BENEFITS OF PROJECT:-**
-              Easy To Operate:
-                   Machine is very simple in the operation unlike other machines; this machine does not include any complicated electronic devices or 
-                   controls. This makes the machine quite easy to operate.
+  
+Easy To Operate:
+     Machine is very simple in the operation unlike other machines; this machine does not include any complicated electronic devices or controls. This 
+     makes the machine quite easy to operate.
 
-             Reduction in process time:
-                  As the electric motor is used for the operation, speed of motor drive is higher and therefore the speed of winding is significantly 
-                  high. In comparison to this the speed of manual winding is much less. This leads in saving lot much process time.
+Reduction in process time:
+     As the electric motor is used for the operation, speed of motor drive is higher and therefore the speed of winding is significantly high. In comparison to this the speed of manual winding is much less. This leads in saving lot much process time.
 
-            Less maintenance:
-                  As only few components are rotating in the machine, there is no need of regular maintenance. Moreover, most of the components used have 
-                  large working life span, which reduces the maintenance of the machine.
+Less maintenance:
+     As only few components are rotating in the machine, there is no need of regular maintenance. Moreover, most of the components used have large working life span, which reduces the maintenance of the machine.
 
-            Increases Human Comfort:
-                Manual winding is quite tedious job to do and it depends completely on the skills of worker .But the machine can be used by any other 
-                person without much knowledge of the winding techniques. Human intervention is needed only at the time of thread breakage. Thus increases 
-                human comfort.
+Increases Human Comfort:
+Manual winding is quite tedious job to do and it depends completely on the skills of worker .But the machine can be used by any other 
+person without much knowledge of the winding techniques. Human intervention is needed only at the time of thread breakage. Thus increases 
+human comfort.
 
-           Inexpensive to Operate:
-                 Simple payback period of the machine is very less. Also the operating cost of the machine is reasonably low as compared to the cost to 
-                 be paid to the skilled worker.
+Inexpensive to Operate:
+      Simple payback period of the machine is very less. Also the operating cost of the machine is reasonably low as compared to the cost to be paid to the skilled worker.
 
 
      
