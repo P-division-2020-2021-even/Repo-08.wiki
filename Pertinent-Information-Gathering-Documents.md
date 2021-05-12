@@ -31,9 +31,9 @@
      |5|Sensors|For rotation count||
      |6|Bluetooth|To control the machine with software or app||
 
-**5. The Cost Estimated is about Rs 4000**
+**5. The Cost Estimated is about Rs/- 4000**
 
-**6. Exiting or Direct solution for the need statement**
+**6. Existing or Direct solution for the need statement**
 
 ### Silk Winding Machine
 
