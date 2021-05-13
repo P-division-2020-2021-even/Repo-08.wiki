@@ -8,7 +8,9 @@
    * Expensive coil winding machines.
    * Low cost and not durable thread winding machines.
    * Bobbin winding machine.
-   * Silk winding machine are expensive. 
+   * Silk winding machine are expensive.
+   * Solenoid winding machine.
+   * Armature winding machine for bigger DC motors
 
 **3. Some of the websites for information about winding machine**
    * motorcoilwindingmachine.com
