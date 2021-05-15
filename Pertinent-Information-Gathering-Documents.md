@@ -37,19 +37,19 @@
 
 **6. Existing or Direct solution for the need statement**
 
-### Silk Winding Machine
+### Wool Winding Machine
 
 **This is the link which we can refer the information about it:-** (https://www.irjet.net/archives/V4/i3/IRJET-V4I3378.pdf)
 
   
- Winding of silk is the most primary and important phase of this process. This job of winding silk is very tiresome and time consuming process.
- The winding of silk thread is very tiresome job. The process is highly time-consuming and less precise. The process totally depends on skill of 
+ Winding of wool is the most primary and important phase of this process. This job of winding wool is very tiresome and time consuming process.
+ The winding of wool thread is very tiresome job. The process is highly time-consuming and less precise. The process totally depends on skill of 
  the labor. Also the time required for the winding varies largely from worker to worker thus making process time unpredictable. There are various 
  types of silk winding machine available in the different textile industries, there machine based on the random, precision, step precision winding 
  system. These machines are particularly fully automated and of high cost, which are not purchasable to the handloom worker. The need of handloom 
- worker for household use or small industries is that to have a low cost silk winding machine.
+ worker for household use or small industries is that to have a low cost wool winding machine.
        
-**This is the image of Automatic Silk Winding Machine:-** 
+**This is the image of Automatic Wool Winding Machine:-** 
 
  ![Silk winding machine](https://5.imimg.com/data5/WE/WJ/QX/ANDROID-13609495/product-jpeg-500x500.png)
       
@@ -64,11 +64,11 @@
 
 **Three zones of winding:-**
 
-   1. Unwinding zone-In this zone silk gets unwounded from hank.
+   1. Unwinding zone-In this zone wool gets unwounded from hank.
 
-   2. Tension zone-In this zone proper thread tension  is maintained for respective type of silk thread.
+   2. Tension zone-In this zone proper thread tension  is maintained for respective type of wool thread.
 
-   3. Winding zone-in this zone silk gets wounded on bobbin.
+   3. Winding zone-in this zone wool gets wounded on bobbin.
 
     
 **Design Methodology:-**
