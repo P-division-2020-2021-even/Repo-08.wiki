@@ -1,1 +1,1 @@
-Welcome to the Repo-08 wiki!
+![TEAM 8 LOGO](https://github.com/P-division-2020-2021-even/Repo-08/blob/main/TEAM%208%20LOGO.png?raw=true)
